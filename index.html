@@ -131,6 +131,7 @@ p.lead{font-size:clamp(16px,1.8vw,20px);color:var(--mut);max-width:680px}
 .steps-start li::before{content:counter(st);grid-row:span 2;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-weight:800;background:rgba(167,139,250,.22);color:#ddd6fe}
 .steps-start b{font-weight:700;color:var(--tx)}.steps-start span{color:var(--mut);font-size:14px}
 .cta{text-decoration:none;cursor:pointer}.cta:hover{filter:brightness(1.08)}.cta:focus-visible{outline:2px solid #ddd6fe;outline-offset:3px}
+.dots{display:flex;gap:8px;margin:18px 0 4px;flex-wrap:wrap}.dot{width:22px;height:22px;border-radius:50%}.dot.r{background:#ef4444}.dot.g{background:#22c55e}
 </style>
 
 <header class="top">
@@ -171,19 +172,21 @@ p.lead{font-size:clamp(16px,1.8vw,20px);color:var(--mut);max-width:680px}
 </div></section>
 
 <section class="slide" id="s4"><div class="in">
-  <span class="pill bad">Crítico</span>
+  <span class="pill bad">Grave</span>
   <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 28px;margin-top:14px">
-    <div class="big c-bad n">4</div>
-    <div><h2 style="margin:0">reclamações sem resposta</h2><p class="lead">E nenhuma das 10 avaliações mais recentes foi respondida.</p></div>
+    <div class="big c-bad n">6 de 10</div>
+    <div><h2 style="margin:0">avaliações recentes são de 1 ou 2 estrelas</h2><p class="lead">E nenhuma das 10 tem resposta da clínica.</p></div>
   </div>
-  <div class="grid g2 stagger">
-    <div class="rev"><span class="stars" style="color:#ef4444">Reclamação</span><q>1 hora e 20 min de atraso</q><span class="noans">✕ Sem resposta</span></div>
-    <div class="rev"><span class="stars" style="color:#ef4444">Reclamação</span><q>Consultas atrasam horas, recepção sempre lotada</q><span class="noans">✕ Sem resposta</span></div>
-    <div class="rev"><span class="stars" style="color:#f97316">Reclamação</span><q>Profissionais muito bons, o problema é o atraso</q><span class="noans">✕ Sem resposta</span></div>
-    <div class="rev" style="border-color:#1f6a3b"><span class="stars" style="color:#22c55e">Elogio</span><q>Ótimo médico, prestativo e atencioso</q><span class="noans">✕ Sem resposta</span></div>
+  <div class="dots" role="img" aria-label="6 de 10 avaliações recentes negativas, 4 positivas"><span class="dot r"></span><span class="dot r"></span><span class="dot r"></span><span class="dot r"></span><span class="dot r"></span><span class="dot r"></span><span class="dot g"></span><span class="dot g"></span><span class="dot g"></span><span class="dot g"></span></div>
+  <p class="lead" style="margin-top:6px">As avaliações mais recentes são as primeiras que o paciente lê ao abrir o perfil. Hoje ele encontra <b style="color:var(--tx)">reclamação atrás de reclamação, sem nenhuma resposta</b>, e vai para a clínica seguinte.</p>
+  <div class="grid g2 stagger" style="margin-top:18px">
+    <div class="rev"><span class="stars" style="color:#ef4444">★☆☆☆☆</span><q>1 hora e 20 min de atraso</q><span class="noans">✕ Sem resposta</span></div>
+    <div class="rev"><span class="stars" style="color:#ef4444">★☆☆☆☆</span><q>Consultas atrasam horas, recepção sempre lotada</q><span class="noans">✕ Sem resposta</span></div>
+    <div class="rev"><span class="stars" style="color:#ef4444">★☆☆☆☆</span><q>Profissionais muito bons, o problema é o atraso</q><span class="noans">✕ Sem resposta</span></div>
+    <div class="rev"><span class="stars" style="color:#ef4444">★☆☆☆☆</span><q>A recepção se negou a ajudar um paciente com dificuldade para andar</q><span class="noans">✕ Sem resposta</span></div>
   </div>
-  <p class="lead" style="margin-top:22px">O tema que se repete é o atraso e o acolhimento da recepção. Quem lê vê o problema — e o silêncio. Até o elogio fica sem voz.</p>
-  <div class="item ok" style="margin-top:16px"><span class="ic">✓</span><div><h4>A resposta é a virada</h4><p>Uma resposta pública e cuidadosa a cada reclamação mostra ao próximo paciente que a clínica escuta e está resolvendo.</p></div></div>
+  <p class="lead" style="margin-top:20px">Os temas se repetem: atraso e acolhimento da recepção. E há elogios aos médicos que também ficaram sem retorno.</p>
+  <div class="item ok" style="margin-top:14px"><span class="ic">✓</span><div><h4>A resposta é a virada</h4><p>Uma resposta pública e cuidadosa a cada reclamação mostra ao próximo paciente que a clínica escuta e está resolvendo. É o passo mais rápido para mudar a primeira impressão.</p></div></div>
 </div></section>
 
 <section class="slide" id="s5"><div class="in">
